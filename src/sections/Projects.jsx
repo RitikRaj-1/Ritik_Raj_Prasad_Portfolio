@@ -106,6 +106,9 @@ export const Projects = () => {
                                     </a>
                                     <a
                                         href={project.github}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`${project.title} on GitHub`}
                                         className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                                     >
                                         <FaGithub className="w-5 h-5" />
@@ -114,16 +117,19 @@ export const Projects = () => {
                             </div>
                             {/* Content */}
                             <div className="p-6 space-y-4">
-                                <div className="flex items-start justify-between">
+                                <div className="flex items-start justify-between gap-3">
                                     <h3 className="text-xl font-semibold group-hover:text-primary transition-colors">
                                         {project.title}
                                     </h3>
-                                    {/* <ArrowUpRight
-                                        className="w-5 h-5 
-                                        text-muted-foreground group-hover:text-primary
-                                        group-hover:translate-x-1 
-                                        group-hover:-translate-y-1 transition-all"
-                                    /> */}
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`${project.title} on GitHub`}
+                                        className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300 shrink-0"
+                                    >
+                                        <FaGithub className="w-5 h-5" />
+                                    </a>
                                 </div>
                                 <p className="text-muted-foreground text-sm">
                                     {project.description}
