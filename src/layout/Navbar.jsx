@@ -84,7 +84,13 @@ export const Navbar = () => {
                     </a>
                 ))}
 
-                <Button size="sm" onClick={() => setIsMobileMenuOpen(false)}>Contact me</Button>
+                <a
+                href="#contact"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-6 py-3 font-medium"
+                >
+        Contact me
+      </a>
             </div>
         </div>)}
     </header>
