@@ -39,8 +39,11 @@ export const Hero = () => {
     return <section className="relative min-h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0">
             <img src="/Hero_bg.png" alt="Hero image"
-                className="w-full h-full object-cover opacity-40" />
-            <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background"></div>
+                className="w-full h-full object-cover hero-bg hero-bg-dark" />
+            <img src="/Hero_bg_light.jpg" alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover hero-bg hero-bg-light" />
+            <div className="absolute inset-0 hero-overlay"></div>
         </div>
 
         {/* Green dots */}
@@ -77,7 +80,7 @@ export const Hero = () => {
                             <br />
                             applications with
                             <br />
-                            <span className="font-serif italic font-normal text-white">
+                            <span className="font-serif italic font-normal text-heading">
                                 purpose and precision.
                             </span>
                         </h1>
@@ -174,7 +177,7 @@ export const Hero = () => {
                     <div className="flex animate-marquee">
                         {[...skills, ...skills].map((skill, idx) => (
                             <div key={idx} className="flex-shrink-0 px-8 py-4">
-                                <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
+                                <span className="text-xl font-semibold skill-marquee-item transition-colors">
                                     {skill}
                                 </span>
                             </div>

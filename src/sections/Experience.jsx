@@ -63,7 +63,7 @@ export const Experience = () => {
             text-secondary-foreground"
             >
             Where ideas meet{" "}
-            <span className="font-serif italic font-normal text-white">
+            <span className="font-serif italic font-normal text-heading">
             engineering.
             </span>
             </h2>
