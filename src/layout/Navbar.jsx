@@ -1,4 +1,5 @@
 import { Button } from "@/components/Button";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -61,15 +62,18 @@ export const Navbar = () => {
                 </div>
             </div>
 
-            <div className="hidden md:block">
-                <Button size="sm" href="#contact">Contact me</Button>
-            </div>
+            <div className="flex items-center gap-2">
+                <ThemeToggle />
+                <div className="hidden md:block">
+                    <Button size="sm" href="#contact">Contact me</Button>
+                </div>
 
-            {/* Mobile nav */}
-            <button className="md:hidden p-2 text-foreground cursor-pointer" 
-                onClick = {() => setIsMobileMenuOpen((prev) => !prev)}>
-                {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+                {/* Mobile nav */}
+                <button className="md:hidden p-2 text-foreground cursor-pointer" 
+                    onClick = {() => setIsMobileMenuOpen((prev) => !prev)}>
+                    {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+                </button>
+            </div>
         </nav>
 
         {/* Mobile menu */}

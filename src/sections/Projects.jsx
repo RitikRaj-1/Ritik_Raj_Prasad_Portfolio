@@ -72,7 +72,7 @@ export const Projects = () => {
                 <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase animate-fade-in">Featured work</span>
                 <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
                     Projects that
-                    <span className="font-serif italic font-normal text-white">
+                    <span className="font-serif italic font-normal text-heading">
                         {" "}
                         make an impact.
                     </span>
@@ -94,7 +94,7 @@ export const Projects = () => {
                                 <div
                                     className="absolute inset-0 
                                 bg-gradient-to-t from-card via-card/50
-                                to-transparent opacity-60"
+                                to-transparent project-image-overlay"
                                 />
                                 {/* Overlay Links */}
                                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
