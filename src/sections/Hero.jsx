@@ -101,7 +101,7 @@ export const Hero = () => {
                         <AnimatedBorderButton
                             onClick={() => {
                                 const link = document.createElement("a");
-                                link.href = "/Ritik_Resume_22-12-2026.pdf";
+                                link.href = "/Ritik_Resume_30-12-2026.pdf";
                                 link.download = "Ritik_Raj_Prasad_Resume.pdf";
                                 document.body.appendChild(link);
                                 link.click();
