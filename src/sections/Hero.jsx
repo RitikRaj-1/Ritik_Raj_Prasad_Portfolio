@@ -2,38 +2,7 @@ import { ArrowRight, Download, ChevronDown } from "lucide-react";
 import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import { Button } from "../components/Button";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
-
-const skills = [
-    // Backend
-    "Java",
-    "Spring Boot",
-    "Spring Security",
-    "Spring Cloud",
-    "Spring Data JPA",
-    "Hibernate",
-    "Microservices",
-    "REST APIs",
-
-    // Frontend
-    "JavaScript",
-    "React",
-    "HTML5",
-    "CSS3",
-    "Tailwind CSS",
-
-    // Database & Messaging
-    "PostgreSQL",
-    "MySQL",
-    "Redis",
-    "Apache Kafka",
-
-    // DevOps & Tools
-    "Docker",
-    "Git",
-    "GitHub",
-    "Maven",
-    "IntelliJ IDEA"
-];
+import { TechCarousel } from "../components/TechCarousel";
 
 export const Hero = () => {
     return <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -61,7 +30,7 @@ export const Hero = () => {
         </div>
 
         {/* Content */}
-        <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
+        <div className="container mx-auto px-6 pt-32 pb-28 relative z-10">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Left Column - Text Column*/}
                 <div className="space-y-8">
@@ -160,31 +129,7 @@ export const Hero = () => {
                 </div>
             </div>
 
-            {/* Skills */}
-            <div className="mt-20 animate-fade-in animation-delay-600">
-                <p className="text-sm text-muted-foreground mb-6 text-center">
-                    Technologies I work with
-                </p>
-                <div className="relative overflow-hidden">
-                    <div
-                        className="absolute left-0 top-0 bottom-0 w-32
-             bg-gradient-to-r from-background to-transparent z-10"
-                    />
-                    <div
-                        className="absolute right-0 top-0 bottom-0 w-32
-             bg-gradient-to-l from-background to-transparent z-10"
-                    />
-                    <div className="flex animate-marquee">
-                        {[...skills, ...skills].map((skill, idx) => (
-                            <div key={idx} className="flex-shrink-0 px-8 py-4">
-                                <span className="text-xl font-semibold skill-marquee-item transition-colors">
-                                    {skill}
-                                </span>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
+            <TechCarousel />
         </div>
 
         <div

@@ -27,7 +27,6 @@
 :root {
   color-scheme: dark;
   --hero-image-opacity: 0.4;
-  --skill-marquee-opacity: 0.5;
   --project-overlay-opacity: 0.6;
   --card-shadow: none;
   --heading-shadow: none;
@@ -50,7 +49,6 @@ html[data-theme="light"] {
   --color-surface: #ffffff;
   --color-heading: #0f1418;
   --hero-image-opacity: 0.92;
-  --skill-marquee-opacity: 0.9;
   --project-overlay-opacity: 0;
   --card-shadow: 0 10px 28px rgba(20, 32, 38, 0.08);
   --heading-shadow: 0 2px 12px rgba(15, 138, 128, 0.28);
@@ -132,12 +130,12 @@ html[data-theme="light"] {
     opacity: var(--project-overlay-opacity);
   }
 
-  .skill-marquee-item {
-    color: color-mix(in srgb, var(--color-muted-foreground) calc(var(--skill-marquee-opacity) * 100%), transparent);
+  .tech-track {
+    scrollbar-width: none;
   }
 
-  .skill-marquee-item:hover {
-    color: var(--color-muted-foreground);
+  .tech-track::-webkit-scrollbar {
+    display: none;
   }
 
   .glow-text {
@@ -230,10 +228,6 @@ html[data-theme="light"] {
 
 .animate-float {
   animation: float 4s ease-in-out infinite;
-}
-
-.animate-marquee {
-  animation: marquee 30s linear infinite;
 }
 
 @keyframes animated-border {
