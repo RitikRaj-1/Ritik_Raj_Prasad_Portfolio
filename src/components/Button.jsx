@@ -1,4 +1,4 @@
-export const Button = ({className, size = "default", children, ...props}) => {
+export const Button = ({ className, size = "default", children, href, ...props }) => {
 
     const baseClasses = "relative overflow-hidden rounded-full font=medium focus:outline-none focus-visible:ring-primary bg-primary text-primary-forground hover:bg-primary/90 shadow-primary/25";
     const sizeClasses = {
@@ -8,9 +8,17 @@ export const Button = ({className, size = "default", children, ...props}) => {
     };
     const classes = `${baseClasses} ${sizeClasses[size]} ${className}`;
 
-    return <button className={classes} {...props}>
-            <span className="relative flex items-center justify-center gap-2">
+    if (href) {
+        return (
+            <a href={href} className={classes}>
                 {children}
-            </span>
-        </button>
+            </a>
+        );
+    }
+
+    return <button className={classes} {...props}>
+        <span className="relative flex items-center justify-center gap-2">
+            {children}
+        </span>
+    </button>
 };
